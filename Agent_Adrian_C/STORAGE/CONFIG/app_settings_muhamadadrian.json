@@ -1,0 +1,5 @@
+{
+  "batas_gagal_login": 5,
+  "interval_pengawas_detik": 1.0,
+  "riwayat_pesan_dikirim": 10
+}

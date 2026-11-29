@@ -1,0 +1,5 @@
+# Inti Agent Adrian menggunakan pustaka bawaan Python 3.10+.
+# Opsional: SQLCipher untuk enkripsi database pada level file.
+# Jika SQLCipher tidak tersedia, database menggunakan SQLite biasa.
+# Aktifkan BitLocker pada Drive C: untuk perlindungan tambahan.
+# sqlcipher3-binary

@@ -1,0 +1,10 @@
+{
+  "versi": 1,
+  "kdf": "scrypt",
+  "n": 32768,
+  "r": 8,
+  "p": 1,
+  "salt_verifikasi": "345d682b1c24fde911b481f419001e70",
+  "salt_kunci_db": "dad6a37f281a037767df51f5a3d5a2ba",
+  "hash_verifikasi": "f001764b92d405e33cefa53eea08afa5e325197e0f684c281a619fb1c6600aa8"
+}
